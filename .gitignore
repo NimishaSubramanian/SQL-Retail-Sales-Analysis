@@ -1,0 +1,14 @@
+# Temporary files
+*.tmp
+*.log
+
+# ZIP files
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
